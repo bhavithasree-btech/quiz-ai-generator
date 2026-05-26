@@ -1,0 +1,8 @@
+Score: 5/5
+Difficulty: Medium | Score: 1/2
+Difficulty: Easy | Score: 1/2
+Difficulty: Hard | Score: 1/2
+Difficulty: Easy | Score: 1/2
+Difficulty: Medium | Score: 1/5
+Difficulty: Easy | Score: 4/5
+Difficulty: Medium | Score: 5/5

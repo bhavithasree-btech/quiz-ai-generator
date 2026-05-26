@@ -1,0 +1,15 @@
+What is Python?|Programming Language
+What is HTML?|Markup Language
+What is CSS?|Styling Language
+Which symbol is used for comments in Python?|#
+Which keyword is used for loop in Python?|for
+What is AI?|Artificial Intelligence
+What is CSS used for?|Styling
+Which function is used to display output in Python?|print()
+Which data type stores True or False?|bool
+Which operator is used for equality check?|==
+Which library is used for Machine Learning?|TensorFlow
+Which method adds item in list?|append()
+Which keyword is used to create function in Python?|def
+What does OOP stand for?|Object Oriented Programming
+Which keyword is used to stop loop?|break
